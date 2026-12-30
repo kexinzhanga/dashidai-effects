@@ -29,8 +29,14 @@ body.demo{background:radial-gradient(ellipse at 45% 0,#322922,transparent 70%),#
 .panel #grid button:last-child,.demo #grid button:last-child{grid-column:auto}
 .panel #grid button{min-height:32px}
 .panel #grid{gap:5px;margin:8px 0}
+.panel .effectFilters{display:grid;grid-template-columns:2fr 3fr;gap:6px;margin:9px 0}
+.panel .effectFilters :is(input,select){background:#141410;color:#ece2ca;min-width:0;width:100%;font:inherit;padding:6px 8px;border:1px solid #806749}
+.panel #grid{max-height:clamp(130px,calc(100vh - 544px),296px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#987748 #181612;grid-template-columns:repeat(3,minmax(0,1fr))}
+.panel #grid button{white-space:normal;gap:4px;line-height:1.25;min-width:0}
+.panel #grid button[hidden],.panel #grid[hidden]{display:none!important}
+@media(max-width:355px){.panel #grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(min-width:801px){.demo #grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
 @media(max-width:800px){.demo #grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-height:779px){body.panel main{padding:9px 12px}body.panel header{margin-bottom:6px}.panel .stage{max-height:145px}.panel .fxSize{margin:6px 0}}
 
-</style><body><script src="./bg.js?v=054"></script></body></html>
+</style><body><script src="./bg.js?v=060"></script></body></html>

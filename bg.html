@@ -1,0 +1,36 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>大时代 · 战斗特效</title><style>*{box-sizing:border-box}html{background:#090c12;color:#f3e4c9;font:14px "Microsoft YaHei UI",sans-serif;color-scheme:dark}body{margin:0;--line:#32373c;--gold:#e3c58a;--soft:#afbbc1;background:radial-gradient(ellipse at 50% 25%,#1a2230,#090d12 76%);min-height:100dvh}main{width:min(1100px,96vw);margin:auto;padding:22px 0}header,footer,.toggles,.gm{display:flex;align-items:center;gap:10px}header{margin:0 0 18px}small{color:var(--gold);font-size:10px}h1{font:700 29px/1.24 "STSong","SimSun",serif;letter-spacing:3px;margin:3px 0 0}svg{width:25px;height:25px;stroke:var(--t,currentColor);vertical-align:middle;flex:none}.gem svg{height:34px;width:34px;transform:rotate(-45deg)}.gem{padding:4px;transform:rotate(45deg);background:#30261f;border:1px solid #ab956c;color:var(--gold);margin:0 14px 0 11px}button,select{font:inherit;color:var(--soft);background:#181e27;border:1px solid var(--line);border-radius:7px;min-height:38px;cursor:pointer;padding:7px 14px;display:flex;align-items:center;justify-content:center;gap:10px;transition:border-color .12s,background .12s}button:hover{color:#fff;border-color:var(--t,var(--gold))}button:disabled{opacity:.5;cursor:default}button.on{background:#352e25;color:#f6d9a3;border-color:#846943}.loop{margin-left:auto;font-size:12px}.loop:before{content:"";height:6px;width:6px;background:#627077;border-radius:50%}.loop.on:before{background:var(--gold);box-shadow:0 0 10px #ffcc7a}.stage{position:relative;overflow:hidden;border:1px solid #665b47;box-shadow:0 14px 46px #0005;border-radius:12px}canvas{width:100%;display:block}#title{position:absolute;left:0;right:0;top:6%;font:700 clamp(14px,1.65vw,20px) SimSun,serif;text-align:center;letter-spacing:3px;text-shadow:0 2px 6px #000}#title:before,#title:after{content:"✦";font-size:12px;color:var(--color);margin:0 17px}#time{height:2px;position:absolute;bottom:0;background:var(--color);box-shadow:0 0 13px var(--color)}#grid{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:14px 0 20px}#grid button{padding:15px 6px;color:#e2e5e9;gap:11px;line-height:1.4;min-width:0}#grid button.active{background:color-mix(in srgb,var(--t) 15%,#151921);border-color:var(--t);color:white}#grid button.active svg{filter:drop-shadow(0 0 7px var(--t))}.toggles{margin-top:19px}#reach{display:flex;gap:5px;margin-right:auto}.toggles>button,.toggles>div button{min-width:74px}footer{justify-content:flex-end;border-top:1px solid var(--line);padding-top:14px}#play,#roll{background:#ebce98;color:#211d18;border-color:transparent;font-weight:bold}#again{margin-right:auto}#note{font-size:12px;margin-top:6px;color:#ceae84}.gm{flex-direction:column;align-items:stretch}select{width:100%;margin-top:5px}label{color:var(--soft);font-size:13px}body.panel{background:#10151e}body.panel main{padding:13px;width:100%}body.panel .gem{display:none}body.panel header{margin-bottom:10px}body.panel h1{font-size:21px}body.panel #title{font-size:12px}body:has(#stage[hidden]) .stage{padding:28px;border:0;box-shadow:none}body.panel #grid{grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0}body.panel #grid button{padding:9px 1px;gap:5px;font-size:12px}body.panel svg{width:19px;height:19px}body.panel .toggles{margin-top:10px}body.panel .toggles button{min-width:56px;padding:6px 10px;min-height:34px}body.panel .gm{gap:8px}[hidden]{display:none!important}@media(max-width:770px){main{width:94vw}#grid{grid-template-columns:repeat(3,1fr);gap:7px}#grid button{padding:11px 3px;font-size:13px;gap:6px}svg{width:21px;height:21px}.toggles,.toggles>div,footer{gap:5px}.toggles>button,.toggles>div button,footer button{min-width:0;padding:6px 10px;font-size:13px}#title{font-size:12px}}
+
+.demo #grid{grid-template-columns:repeat(7,1fr)}.demo #grid button:last-child{grid-column:span 2}
+.panel #grid button:last-child{grid-column:span 3}
+@media(max-width:820px){.demo #grid{grid-template-columns:repeat(3,1fr)}.demo #grid button:last-child{grid-column:span 3}}
+
+
+#dye{display:flex;align-items:center;gap:10px;margin-top:9px}#dye input{background:none;height:30px;padding:0;border:0;cursor:pointer}#dye button{font-size:12px;min-height:26px;padding:4px 10px}
+.demo #grid{grid-template-columns:repeat(5,1fr)}.demo main{width:min(980px,94vw)}.demo #grid button{padding:9px 4px}.panel #grid button{padding:6px 0;min-height:33px}@media(max-width:720px){.demo #grid{grid-template-columns:repeat(3,1fr)}}
+
+
+/* Keep the actual Owlbear panel compact. The standalone sketchbook uses warm paper accents. */
+body.demo{background:radial-gradient(ellipse at 45% 0,#322922,transparent 70%),#100f0f;--line:#453d34}
+.demo .stage{border-color:#8c6f44;border-radius:6px}
+.demo button{background:#221e1b;border-color:#4a4036;color:#decdb4}
+.demo button:hover{background:#362e25;border-color:var(--gold);color:#fff2d1}
+.demo button.on{background:#463526;border-color:#be9056;color:#ffe2a4}
+.demo #grid button{font:600 15px "SimSun","STSong",serif;min-height:44px;letter-spacing:.08em}
+.demo #grid button.active{background:color-mix(in srgb,var(--t) 17%,#211c18);color:#fff6da;border-color:var(--t)}
+.demo .gem{background:#33261c}.demo header .loop{font-size:13px}
+@media(max-width:520px){.demo #grid button{font-size:13px;gap:5px;letter-spacing:0}.demo #title{font-size:12px}.demo .toggles button{padding:5px 8px}}
+
+.fxSize,.fxSize label{display:flex;align-items:center;gap:10px}
+.fxSize{margin:10px 0 4px;color:#f0cc89;font-variant-numeric:tabular-nums}
+.fxSize label{flex:1;white-space:nowrap;min-width:0}
+.fxSize input{width:100%;min-width:56px;accent-color:#eac685;cursor:pointer}
+.fxSize button{font-size:12px;padding:4px 9px;min-height:26px}
+.fxSize output{min-width:42px;text-align:right}
+.panel #grid button:last-child,.demo #grid button:last-child{grid-column:auto}
+.panel #grid button{min-height:32px}
+.panel #grid{gap:5px;margin:8px 0}
+@media(min-width:801px){.demo #grid{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media(max-width:800px){.demo #grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-height:779px){body.panel main{padding:9px 12px}body.panel header{margin-bottom:6px}.panel .stage{max-height:145px}.panel .fxSize{margin:6px 0}}
+
+</style><body><script src="./bg.js"></script></body></html>

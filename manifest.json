@@ -1,6 +1,6 @@
 {
   "manifest_version": 1,
-  "version": "0.5.0",
+  "version": "0.5.1",
   "name": "大时代 · 战斗特效",
   "description": "制作、预览、共享和分配组合技能。26 种战斗特效，支持近战、远程、暴击与多目标。",
   "icon": "https://kexinzhanga.github.io/dashidai-effects/icon.svg",

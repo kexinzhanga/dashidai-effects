@@ -69,6 +69,12 @@ body.withStudio{background:radial-gradient(ellipse at 10% 0,#30293b62,transparen
 #studio .entryActions .accent{color:#ffde9c;background:#38312d;border-color:#796142}
 #studio .entryActions .removeSkill{flex:0 0 28px;background:transparent;border:0;color:#95a2b8}
 #studio .entryActions .removeSkill:hover{color:#ff978c}
+#studio .shareToggle{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 3px;font-size:12px;cursor:pointer;white-space:nowrap;color:#c8bda6}
+#studio .shareToggle:has(:checked){color:#f5d592}
+#studio .shareToggle:has(:disabled){cursor:progress;opacity:.65}
+#studio .shareToggle input[type=checkbox]{cursor:inherit;accent-color:#d3af68;width:16px;height:16px;flex:none}
+#studio .shareToggle:focus-within{outline:1px solid #dfbd77;outline-offset:2px}
+#studio button.updateShare{width:100%;margin-top:7px}
 #studio .entryActions svg{height:15px;width:15px}
 #studio .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #studio .bookEmpty{padding:40px 0;display:grid;justify-items:center;gap:14px;color:#a3aec1;font-size:13px;font-weight:400}
@@ -238,4 +244,4 @@ body,body.withStudio,#studio{--line:var(--seam);--gold:var(--highlight);--soft:v
 #studio .entryActions .removeSkill:hover{color:#ffcdb2;background:#591e15}
 #grid{gap:4px}
 @media(max-width:335px){#studio{padding-inline:10px}#studio .entry,#studio .effectBox{padding:10px}#studio .entryActions button,#studio .kinds button{padding-inline:5px}}
-</style><body><script src="./panel.js?v=051"></script></body></html>
+</style><body><script src="./panel.js?v=052"></script></body></html>

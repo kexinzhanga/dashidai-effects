@@ -1,15 +1,15 @@
 {
   "manifest_version": 1,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "name": "大时代 · 战斗特效",
-  "description": "21 种手绘特效，可调大小，支持骰娘组合、近战、远程、暴击与多目标。",
+  "description": "制作、预览、共享和分配组合技能。21 种战斗特效，支持近战、远程、暴击与多目标。",
   "icon": "https://kexinzhanga.github.io/dashidai-effects/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-effects/bg.html",
   "action": {
     "title": "大时代 · 战斗特效",
     "icon": "https://kexinzhanga.github.io/dashidai-effects/icon.svg",
     "popover": "https://kexinzhanga.github.io/dashidai-effects/index.html",
-    "width": 370,
+    "width": 388,
     "height": 765
   }
 }

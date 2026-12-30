@@ -33,4 +33,84 @@ body.demo{background:radial-gradient(ellipse at 45% 0,#322922,transparent 70%),#
 @media(max-width:800px){.demo #grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-height:779px){body.panel main{padding:9px 12px}body.panel header{margin-bottom:6px}.panel .stage{max-height:145px}.panel .fxSize{margin:6px 0}}
 
-</style><body><script src="./panel.js"></script></body></html>
+body.withStudio{background:radial-gradient(ellipse at 10% 0,#30293b62,transparent 380px),#10151e;max-width:480px;margin:auto;color:#f1f0e9;--soft:#b7c1d2;--line:#353c4b;--gold:#f3d296;font-size:14px}
+.withStudio #modes{display:flex;position:sticky;top:0;z-index:3;background:#161b26;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff14;padding:6px 12px;gap:5px;min-height:47px}
+#modes span{font-size:14px;letter-spacing:2px;color:var(--gold)}
+#modes button{flex:1;border:0;background:transparent;min-height:34px;gap:7px;font-size:14px}
+#modes button.on{color:#ffdc9e;background:#f6cd8712;box-shadow:inset 0 0 0 1px #f6cd8730}
+#studio{padding:15px 15px 7px;--mint:#90e1c7;--mono:Consolas,'Microsoft YaHei UI',monospace}
+#studio :is(h2,p){margin:0}#studio h2{font:600 19px/1.35 'Microsoft YaHei UI',sans-serif;letter-spacing:.5px}
+#studio :is(button,input,select){min-width:0;min-height:33px;font-size:13px;border-radius:8px}
+#studio button{padding:6px 10px;gap:5px;line-height:1.42}
+#studio button:focus-visible,#modes button:focus-visible,#studio :is(input,select):focus-visible{outline:2px solid #ddb976;outline-offset:1px}
+#studio button.goldBtn{background:linear-gradient(100deg,#ffe4ae,#deb275);border:1px solid #ebcf94;color:#251e17;font-weight:600}
+#studio button.goldBtn:hover{background:#ffdda5}
+#studio button.lineBtn{background:transparent;border:0;padding:3px 6px;color:var(--gold);min-height:29px}
+#studio :is(.studioLine,.entryTop,.entryMeta,.entryActions,.dye,.dye label,.ammo,.ammo>label:first-child,.lookup,.piece,.typeStrip,.typeFoot,.check){display:flex;align-items:center;gap:8px}
+#studio :is(.studioLine,.dye,.ammo){justify-content:space-between}
+#studio :is(.two,.kinds){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
+#studio .kinds{grid-template-columns:repeat(3,minmax(0,1fr))}
+#studio :is(.kinds,.shelves,.reach){gap:3px;background:#0d1119;border:1px solid #2d3341;padding:3px;border-radius:10px}
+#studio :is(.kinds,.shelves,.reach)>button{padding:5px;background:none;border:1px solid transparent}
+#studio :is(.kinds,.shelves,.reach)>button.on{border-color:#ad8758;background:#3b3332;color:#ffdb9f}
+#studio :is(#bookView,#shelfRows){display:grid;grid-template-columns:minmax(0,1fr);gap:13px}
+#studio :is(.entry,.effectBox,.parts){background:#1b212e;border:1px solid #ffffff16;border-radius:13px;display:grid;grid-template-columns:minmax(0,1fr);gap:9px;padding:12px}
+#studio .entryTop>div{min-width:0;flex:1}
+#studio .entryTop strong{font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+#studio .entryMeta:not(:empty){min-height:16px;margin-top:3px;gap:5px}
+#studio .entryMeta small{font-size:11px;color:var(--mint)}
+#studio .crest{display:grid;place-items:center;width:41px;height:41px;flex:none;border:1px solid color-mix(in srgb,var(--t,var(--gold)) 30%,transparent);border-radius:12px;color:var(--gold);background:color-mix(in srgb,var(--t,var(--gold)) 10%,#151823)}
+#studio .crest svg{height:24px;width:24px;filter:drop-shadow(0 1px 4px color-mix(in srgb,var(--t,var(--gold)) 26%,transparent))}
+#studio .subtle,#studio .formula{color:#bac5d7;line-height:1.65;font-size:13px;overflow-wrap:anywhere}
+#studio .entryActions{display:flex;border-top:1px solid #ffffff12;padding-top:9px;gap:6px}
+#studio .entryActions button{flex:1;padding:5px 3px;background:#252d3b;color:#dce2ec;font-size:12px;gap:3px;white-space:nowrap}
+#studio .entryActions .accent{color:#ffde9c;background:#38312d;border-color:#796142}
+#studio .entryActions .removeSkill{flex:0 0 28px;background:transparent;border:0;color:#95a2b8}
+#studio .entryActions .removeSkill:hover{color:#ff978c}
+#studio .entryActions svg{height:15px;width:15px}
+#studio .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#studio .bookEmpty{padding:40px 0;display:grid;justify-items:center;gap:14px;color:#a3aec1;font-size:13px;font-weight:400}
+#studio .bookEmpty svg{color:var(--gold);width:29px;height:29px}
+#studio :is(input[type=text],select){display:block;margin-top:5px;background:#0d131d;border:1px solid #384256;color:#f4f2ed;width:100%;height:37px;font:15px var(--mono);padding:7px 10px}
+#studio :is(select,input[data-k=name]){font-family:inherit}
+#studio .lookup{white-space:nowrap}#studio .lookup input{margin:0}
+#studio .effectBox .two{align-items:end}
+#studio .reach button{min-height:29px}
+#studio .fxSize{margin:0;gap:7px}#studio .fxSize input{min-height:22px}
+#studio .dye input{height:27px;width:53px;min-height:0;border:none;background:none;cursor:pointer;padding:0}
+#studio .ammo>label:first-child{gap:6px;white-space:nowrap;cursor:pointer}
+#studio .ammo>label+label{font-size:11px}
+#studio .ammo>label+label input{height:31px}
+#studio input[type=checkbox]{min-height:0;width:16px;height:16px;margin:0;accent-color:var(--gold)}
+#studio #skillStage{position:relative;border-radius:8px;overflow:hidden;border:1px solid #9a794878;background:#191918}
+#skillStage>div{position:absolute;top:6px;right:6px}
+#studio #skillStage button{min-height:24px;padding:3px 7px;font-size:11px;background:#12151fcf}
+#studio #skillStage button.on{background:#4a3428}
+#studio summary{cursor:pointer;color:#c5cfdf;font-size:13px;padding:5px 0}
+#studio .parts strong{font-size:13px}
+#studio .choices{display:grid;gap:6px;max-height:192px;overflow:auto;scrollbar-width:thin}
+#studio .piece{text-align:left;justify-content:flex-start;background:#131924;gap:6px;font-size:13px;overflow-wrap:anywhere}
+#studio .piece.included{color:#eed8ab;background:#302c2b;border-color:#6e5942}
+#studio .piece span{flex:1}
+#studio .piece b{max-width:52%;font:13px var(--mono);text-align:right}
+#studio .piece svg,#studio .sigil{width:15px;height:15px}
+#total{display:flex;justify-content:space-between;color:var(--gold);gap:6px;font-size:13px;overflow-wrap:anywhere}
+#total span{flex:none}#total b{font:15px var(--mono)}#total em{font-style:normal;color:#ffad9c}
+#studio .editorFoot{position:sticky;bottom:0;padding:9px 0 10px;background:#10151ef7;border-top:1px solid #ffffff18;z-index:2}
+#studio .editorFoot button{width:100%;font-size:15px;height:42px}
+#skillTags:empty{display:none}
+#studio .typeStrip{flex-wrap:wrap;gap:5px}
+#studio .typeStrip button{gap:4px;font-size:12px;min-height:28px;padding:4px 7px;overflow-wrap:anywhere}
+#studio .typeStrip small{font-size:11px;color:#b2bdcd}
+#studio .typeStrip .tagged{border-color:#637082}
+#studio dialog{width:min(360px,95%);padding:16px;border-radius:14px;background:#1a212e;border:1px solid #4a5261;color:#fff;box-shadow:0 15px 70px #0009;max-height:90vh;overflow:auto;overflow-wrap:anywhere}
+#studio dialog::backdrop{background:#030611b3;backdrop-filter:blur(3px)}
+#studio dialog[open],#studio .typeModal{display:grid;gap:15px}
+#studio .head,#studio .types span{display:flex;align-items:center;gap:4px}
+#studio .head{justify-content:space-between}#studio h3{margin:0}
+#studio .school{display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px;align-items:center;margin-bottom:8px}
+#studio .school>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+#studio .school button{padding:5px 2px;font-size:12px}
+#skillNotice{position:fixed;z-index:5;left:50%;bottom:66px;transform:translateX(-50%);border:1px solid #907246;border-radius:10px;background:#29241ff5;padding:9px 14px;font-size:13px;color:#ffdda1;width:max-content;max-width:88%;box-shadow:0 6px 20px #0005;overflow-wrap:anywhere;pointer-events:none}
+@media(max-width:340px){#studio{padding:11px 9px}#studio :is(.entry,.effectBox,.parts){padding:9px}#studio .entryActions{gap:4px}#studio .entryActions button{font-size:11px}#studio .entryActions button:not(.removeSkill) svg{display:none}#studio .two{gap:7px}#studio .studioLine h2{font-size:17px}}
+</style><body><script src="./panel.js?v=040"></script></body></html>

@@ -67,13 +67,19 @@ body.withStudio{background:radial-gradient(ellipse at 10% 0,#30293b62,transparen
 #studio :is(.studioLine,.entryTop,.entryMeta,.entryActions,.dye,.dye label,.ammo,.ammo>label:first-child,.lookup,.piece,.typeStrip,.typeFoot,.check){display:flex;align-items:center;gap:8px}
 #studio :is(.studioLine,.dye,.ammo){justify-content:space-between}
 #studio :is(.two,.kinds){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:end}
-#studio .kinds{grid-template-columns:repeat(4,minmax(0,1fr))}
+#studio .kinds{grid-template-columns:repeat(3,minmax(0,1fr)) .84fr .72fr}
+#studio .kinds button[data-a="kind:4"]{color:#92ebbd}
+#studio .saveRates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#studio .saveRates select{font-size:12px;padding-inline:5px}
+#studio .saveRates label:nth-child(-n+2){color:#efac82}
+#studio .saveRates label:nth-child(n+3){color:#95dbbc}
+#studio #rateFields[hidden]{display:none}
 #studio .kinds button{font-size:12px;white-space:nowrap}
 #studio .footprint{padding:10px 12px;border:1px solid #80623f88;background:linear-gradient(110deg,#49341d36,#0d0e0f70);display:grid;gap:8px}
 #studio .footprint label{min-width:0}
 #studio .footprint input{font-variant-numeric:tabular-nums}
 #skillStage small{color:#ebd1a0;letter-spacing:2px;padding:3px 6px;background:#171512cc}
-@media(max-width:345px){#studio .kinds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:345px){#studio .kinds{grid-template-columns:repeat(6,minmax(0,1fr))}#studio .kinds button{grid-column:span 2}#studio .kinds button:nth-child(n+4){grid-column:span 3}#studio .saveRates{grid-template-columns:1fr 1fr}}
 #studio :is(.kinds,.shelves,.reach){gap:3px;background:#0d1119;border:1px solid #2d3341;padding:3px;border-radius:10px}
 #studio :is(.kinds,.shelves,.reach)>button{padding:5px;background:none;border:1px solid transparent}
 #studio :is(.kinds,.shelves,.reach)>button.on{border-color:#ad8758;background:#3b3332;color:#ffdb9f}
@@ -282,4 +288,4 @@ body,body.withStudio,#studio{--line:var(--seam);--gold:var(--highlight);--soft:v
 #studio .entryActions .removeSkill:hover{color:#ffcdb2;background:#591e15}
 #grid{gap:4px}
 @media(max-width:335px){#studio{padding-inline:10px}#studio .entry,#studio .effectBox{padding:10px}#studio .entryActions button,#studio .kinds button{padding-inline:5px}}
-</style><body><script src="./panel.js?v=090"></script></body></html>
+</style><body><script src="./panel.js?v=0100"></script></body></html>

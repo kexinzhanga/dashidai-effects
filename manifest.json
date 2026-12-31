@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "version": "0.6.0",
+  "version": "0.7.1",
   "name": "大时代 · 战斗特效",
-  "description": "制作、预览、共享和分配组合技能。74 种战斗特效，含飞剑、万剑归宗与现代武器。可设置持续轮数和结算时机。",
+  "description": "玩家与 DM 均可制作、导入导出及分配技能。玩家新保存的技能自动同步给 DM。75 种战斗特效，含墨龙出海、水墨剑气、箭雨。可设置持续轮数、地形和视野效果。",
   "icon": "https://kexinzhanga.github.io/dashidai-effects/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-effects/bg.html",
   "action": {

@@ -1,8 +1,8 @@
 {
   "manifest_version": 1,
-  "version": "0.7.1",
+  "version": "0.8.0",
   "name": "大时代 · 战斗特效",
-  "description": "玩家与 DM 均可制作、导入导出及分配技能。玩家新保存的技能自动同步给 DM。75 种战斗特效，含墨龙出海、水墨剑气、箭雨。可设置持续轮数、地形和视野效果。",
+  "description": "玩家与 DM 均可制作、导入导出及分配技能。玩家新保存的技能自动同步给 DM。76 种特效均可调色，支持攻击者、被攻击者、指定范围和持续伤害动画。",
   "icon": "https://kexinzhanga.github.io/dashidai-effects/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-effects/bg.html",
   "action": {
